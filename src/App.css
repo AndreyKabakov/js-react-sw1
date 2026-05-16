@@ -1,0 +1,43 @@
+:root {
+  --color-main: #ffc500;
+  --bg-color-grey: rgba(68, 69, 67, 0.6);
+  --bg-color-red: rgba(204, 3, 35, 0.5);
+}
+header, footer {
+  background-color: var(--bg-color-grey);
+}
+
+/* Header */
+
+/* Main */
+
+.float-start > img {
+  box-shadow: 0.6rem 0.6rem 0.6rem gray;
+}
+
+.far-galaxy {
+  letter-spacing: 0.1em;
+  text-align: justify;
+}
+
+.rounded-bottom-left {
+  border-bottom-left-radius: 2rem;
+}
+
+.rounded-bottom-right {
+  border-bottom-right-radius: 2rem;
+}
+
+/* Footer */
+
+footer {
+  height: 5rem;
+}
+
+/* Customization */
+
+.btn-danger {
+  background-color: var(--bg-color-red);
+  border-color: var(--color-main);
+  color: var(--color-main);
+}
